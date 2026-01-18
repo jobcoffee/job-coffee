@@ -1,0 +1,166 @@
+/* job.coffee — vintage/normcore base */
+
+/* A soft “paper” background + ink */
+:root {
+  --paper: #fbf7f2;
+  --paper-2: #f4efe7;
+  --ink: #2b2a28;
+  --ink-2: rgba(43, 42, 40, 0.72);
+  --rule: rgba(43, 42, 40, 0.18);
+  --accent: #0f6b5f; /* muted teal */
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: 0.1px;
+}
+
+/* Narrow reading width = vintage web */
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 18px 56px;
+}
+
+.siteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 0 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.2px;
+}
+
+.nav {
+  display: flex;
+  gap: 14px;
+  font-size: 14px;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover { color: var(--accent); }
+
+.kicker {
+  margin: 14px 0 0;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 18px 0;
+}
+
+.h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 20px 0 8px;
+}
+
+.h2 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.25;
+  margin: 18px 0 8px;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.listing {
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--rule);
+}
+
+.listingTitle {
+  font-weight: 700;
+}
+
+.meta {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--ink-2);
+  background: var(--paper-2);
+  vertical-align: baseline;
+  margin-left: 6px;
+}
+
+.box {
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  padding: 12px 14px;
+}
+
+pre, code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 13px;
+}
+
+.prose {
+  font-size: 16px;
+  line-height: 1.65;
+  margin-top: 10px;
+}
+
+.prose p { margin: 0 0 12px; }
+.prose p:last-child { margin-bottom: 0; }
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.metaRow .sep {
+  color: var(--ink-2);
+}
+
+
+@media print {
+  :root { --paper: #fff; --paper-2: #fff; --rule: #000; --ink: #000; }
+
+  .nav, .kicker a, a[href^="mailto:"], a[href^="http"] {
+    text-decoration: none;
+  }
+
+  .siteHeader { border-bottom: 1px solid #000; }
+  .badge { border-color: #000; }
+  .box { border-color: #000; background: #fff; }
+}
+

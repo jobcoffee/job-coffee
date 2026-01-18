@@ -1,0 +1,45 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum JobStatus {
+  DRAFT
+  PENDING
+  PUBLISHED
+  REJECTED
+}
+
+enum JobType {
+  FULL_TIME
+  PART_TIME
+  CONTRACT
+}
+
+model Job {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  title       String
+  companyName String
+  location    String
+  isRemote    Boolean   @default(false)
+  jobType     JobType
+  description String
+  howToApply  String
+  status      JobStatus @default(PENDING)
+  postedAt    DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([status, postedAt])
+}
+
+model Subscriber {
+  id          String   @id @default(cuid())
+  email       String   @unique
+  createdAt   DateTime @default(now())
+  confirmedAt DateTime?
+}
