@@ -19,29 +19,27 @@ export default async function HomePage() {
         <SiteHeader />
 
         <p className="kicker">
-          Hello internet user. Welcome to job.coffee — a small job board for independent coffee
-          people. Also: welcome to 2005.
+          An independent job board for the coffee industry. 
         </p>
 <p className="small">
-  Based in Calgary. Listing coffee jobs everywhere.
+   Built in Calgary. Listing coffee jobs from around the world.
 </p>
 
 
-        <h1 className="h1">Coffee jobs, minus the noise.</h1>
+        <h1 className="h1">Coffee jobs for coffee people.</h1>
 
         <p className="small">
-          No feeds. No “easy apply” dopamine. Just listings for cafés, roasters, service techs, and
-          coffee software.
+          No algorithms. No feeds. No easy apply.
+
+          Just coffee jobs.
         </p>
 
         <hr className="rule" />
 
         <section>
           <div className="h2">
-            Recent listings{" "}
-            <span className="badge" title="Temporary while we build publishing">
-              dev
-            </span>
+            Recent listings
+        
           </div>
 
           {jobs.length === 0 ? (

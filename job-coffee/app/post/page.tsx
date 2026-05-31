@@ -23,7 +23,7 @@ Please post this listing:
 Thanks,
 `;
 
-  const mailto = `mailto:post@job.coffee?subject=${encodeURIComponent(
+  const mailto = `mailto:hi@job.coffee?subject=${encodeURIComponent(
     subject
   )}&body=${encodeURIComponent(body)}`;
 
@@ -48,7 +48,7 @@ Thanks,
         <div className="box">
           <p>
             Send your posting to{" "}
-            <a href={mailto}>post@job.coffee</a>{" "}
+            <a href={mailto}>hi@job.coffee</a>{" "}
             <span className="small">(opens a pre-filled email)</span>
           </p>
 
@@ -71,44 +71,7 @@ Thanks,
 </p>
 
         </div>
-<div className="box" style={{ marginTop: 24 }}>
-  <h2 className="h2" style={{ marginTop: 0 }}>
-    Vendors & services
-  </h2>
 
-  <p className="small">
-    We’re working on a marketplace for coffee equipment, parts, repairs, and services —
-    especially for independent cafés.
-  </p>
-
-  <p className="small">
-    If you run a service business (technician, parts supplier, equipment refurbisher, etc.)
-    and want to be listed when this launches, email{" "}
-    <a
-      href={`mailto:market@job.coffee?subject=${encodeURIComponent(
-        "Marketplace listing — job.coffee"
-      )}&body=${encodeURIComponent(`Hello job.coffee,
-
-I’m interested in listing a business in your upcoming marketplace.
-
-Business name:
-Website:
-City / region served:
-What we do (short description):
-Contact email:
-
-Thanks,
-`)}`}
-    >
-      market@job.coffee
-    </a>
-    .
-  </p>
-
-  <p className="small">
-    No storefronts, no drop-shipping, no mass listings — just useful services.
-  </p>
-</div>
 
         <hr className="rule" />
 

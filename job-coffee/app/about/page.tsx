@@ -57,7 +57,7 @@ export default function AboutPage() {
 
         <p className="small">
           Employers: posting flow is coming soon. For now, email{" "}
-          <a href="mailto:post@job.coffee">post@job.coffee</a> with the details.
+          <a href="mailto:post@job.coffee">hi@job.coffee</a> with the details.
         </p>
       </div>
     </main>

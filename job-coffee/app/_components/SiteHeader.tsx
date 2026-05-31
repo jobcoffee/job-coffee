@@ -4,7 +4,9 @@ export default function SiteHeader() {
   return (
     <header className="siteHeader">
       <div className="brand">
-        <Link href="/">job.coffee</Link>
+        <Link href="/" className="brand">
+  <img src="/logo.png" alt="job.coffee" className="brandLogo" />
+</Link>
       </div>
 
       <nav className="nav" aria-label="Site navigation">

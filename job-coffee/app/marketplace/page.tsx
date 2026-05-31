@@ -9,14 +9,15 @@ export default function MarketplacePage() {
         <SiteHeader />
 
         <p className="kicker">
-          Not a store (yet). More like the classifieds section for coffee equipment.
+          A marketplace for independent coffee shops. Machines, parts, repairs, and supplies.
         </p>
 
         <h1 className="h1">Marketplace</h1>
 
         <p className="small">
-          Soon, job.coffee will also list machines, parts, repairs, and supplies for independent
-          coffee shops. The goal is simple: make it easier to keep great cafés running.
+          We’re building a curated directory of trusted vendors and service providers for
+          independent cafés. If you sell or service coffee equipment, parts, or supplies, email us to
+          be listed.
         </p>
 
         <hr className="rule" />
@@ -59,7 +60,7 @@ export default function MarketplacePage() {
         <p className="small">
           Email{" "}
           <a href="mailto:market@job.coffee?subject=Marketplace%20listing%20(%20vendor%20%2F%20tech%20%2F%20parts%20)">
-            market@job.coffee
+            hi@job.coffee
           </a>{" "}
           with:
         </p>

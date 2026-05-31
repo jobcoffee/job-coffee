@@ -28,7 +28,6 @@ export default async function JobsPage() {
       title,
       "companyName",
       location,
-      "isRemote",
       "jobType",
       status,
       COALESCE("postedAt","createdAt") as "sortDate"
@@ -75,7 +74,6 @@ export default async function JobsPage() {
 
                   <div className="meta">
                     {j.location}
-                    {j.isRemote ? " · Remote" : ""}
                     {j.jobType ? ` · ${String(j.jobType).toLowerCase().replaceAll("_", "-")}` : ""}
                     {date ? ` · Posted ${date}` : ""}
                   </div>
@@ -89,7 +87,7 @@ export default async function JobsPage() {
 
         <p className="small">
           Employers: email{" "}
-          <a href="mailto:post@job.coffee">post@job.coffee</a> to post a listing.
+          <a href="mailto:hi@job.coffee">hi@job.coffee</a> to post a listing.
         </p>
 <hr className="rule" />
 
