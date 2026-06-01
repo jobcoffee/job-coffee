@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect, notFound } from "next/navigation";
 import { sql } from "@/lib/db";
 import SiteHeader from "../../_components/SiteHeader";
+import SiteFooter from "../../_components/SiteFooter";
 
 export const dynamic = "force-dynamic";
 
@@ -44,6 +45,7 @@ export default async function AdminJobsPage({
     <main>
       <div className="container">
         <SiteHeader />
+        
 
         <p className="kicker">Admin · publish queue</p>
         <h1 className="h1">Jobs</h1>
@@ -90,6 +92,7 @@ export default async function AdminJobsPage({
             </div>
           </div>
         ))}
+        <SiteFooter />
       </div>
     </main>
   );

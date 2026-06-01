@@ -1,4 +1,5 @@
 import SiteHeader from "../_components/SiteHeader";
+import SiteFooter from "../_components/SiteFooter";
 
 export const dynamic = "force-dynamic";
 
@@ -57,8 +58,9 @@ export default function AboutPage() {
 
         <p className="small">
           Employers: posting flow is coming soon. For now, email{" "}
-          <a href="mailto:post@job.coffee">hi@job.coffee</a> with the details.
+          <a href="mailto:hi@job.coffee">hi@job.coffee</a> with the details.
         </p>
+        <SiteFooter />
       </div>
     </main>
   );

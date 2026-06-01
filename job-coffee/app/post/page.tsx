@@ -1,5 +1,5 @@
 import SiteHeader from "../_components/SiteHeader";
-
+import SiteFooter from "../_components/SiteFooter";
 export const dynamic = "force-dynamic";
 
 export default function PostJobPage() {
@@ -78,6 +78,7 @@ Thanks,
         <p className="small">
           Based in Calgary. Posting coffee jobs everywhere.
         </p>
+        <SiteFooter />
       </div>
     </main>
   );

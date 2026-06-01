@@ -1,5 +1,5 @@
 import SiteHeader from "../_components/SiteHeader";
-
+import SiteFooter from "../_components/SiteFooter";
 export const dynamic = "force-dynamic";
 
 export default function MarketplacePage() {
@@ -7,7 +7,7 @@ export default function MarketplacePage() {
     <main>
       <div className="container">
         <SiteHeader />
-
+        
         <p className="kicker">
           A marketplace for independent coffee shops. Machines, parts, repairs, and supplies.
         </p>
@@ -59,7 +59,7 @@ export default function MarketplacePage() {
         <h2 className="h2">Want to be listed?</h2>
         <p className="small">
           Email{" "}
-          <a href="mailto:market@job.coffee?subject=Marketplace%20listing%20(%20vendor%20%2F%20tech%20%2F%20parts%20)">
+          <a href="mailto:hi@job.coffee?subject=Marketplace%20listing%20(%20vendor%20%2F%20tech%20%2F%20parts%20)">
             hi@job.coffee
           </a>{" "}
           with:
@@ -73,6 +73,8 @@ export default function MarketplacePage() {
         </ul>
 
         <p className="kicker">Coming soon: listings, categories, and a “parts wanted” board.</p>
+     <SiteFooter />
+
       </div>
     </main>
   );

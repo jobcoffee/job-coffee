@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { sql } from "@/lib/db";
 import SiteHeader from "../_components/SiteHeader";
+import SiteFooter from "../_components/SiteFooter"; 
 
 export const dynamic = "force-dynamic";
 
@@ -97,7 +98,7 @@ export default async function JobsPage() {
   <Link href="/jobs/city/vancouver">Vancouver</Link> ·{" "}
   <Link href="/jobs/city/new-york">New York</Link>
 </p>
-
+<SiteFooter />
       </div>
     </main>
   );
